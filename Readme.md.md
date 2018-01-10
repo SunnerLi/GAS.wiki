@@ -45,6 +45,10 @@ In our experiments, we train the models for 2000 iterations, and capture the inf
 Next, we shows the loss curve of discriminator. Unlike my inference, the loss of discriminator approximate to zero! It means the discriminator can judge if the image is fake or not, but generator cannot learn anything. I might not give any explanation about this result but using original discriminator might be the best idea.    
 
 ![](https://github.com/SunnerLi/GAS/blob/master/output/result.gif)    
+original | depthwise conv + inception | inception(k=32)
+---- | ---| ---
+depthwise conv + inception + dense | inception(k=16) | inception(k=8)
+    
 At last, we shows the render performance of these six images. As you can see, the performance which model adopt depth-wise separable convolution is very poor! To reduce the size of model, we try to reduce the number of base filter in inception idea. Fortunately, the mode collapse problem occurs. 
     
 
