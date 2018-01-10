@@ -22,3 +22,10 @@ Case explain
 4. fuse the idea of depthwise separable convolutions, inception and 4 dense block
 5. Only adopt inception idea with the number of base filter is 16
 6. Only adopt inception idea with the number of base filter is 8
+
+Environment
+---
+* CPU: Intel(R) Core(TM) i7-4790
+* GPU: GeForce® GTX 1080 Ti
+* RAM: 32GB
+* OS : Ubuntu 16.04 
