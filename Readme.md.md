@@ -1,5 +1,9 @@
 # GAS - Generative Auxiliary Strategy to Accelerate Unconditional GAN training
 
+[![Packagist](https://img.shields.io/badge/Tensorflow-1.3.0-yellow.svg)]()
+[![Packagist](https://img.shields.io/badge/Tensorlayer-1.7.3-yellow.svg)]()
+[![Packagist](https://img.shields.io/badge/Python-2.7+-blue.svg)]()
+
 Motivation
 ---
 How to train generative adversarial network is a very popular issue in recent year. However, you should create the two network to train GAN. The major part of the GAN is generator network that it will learn the join probability of the prior distribution and the observation. On the contrary, the goal of discriminator is just need to give the right guide of JS divergence and lead the generator to revise the parameter toward the right orientation.     
