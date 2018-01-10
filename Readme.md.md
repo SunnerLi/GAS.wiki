@@ -26,6 +26,11 @@ Case explain
 Environment
 ---
 * CPU: Intel(R) Core(TM) i7-4790
-* GPU: GeForce® GTX 1080 Ti
+* GPU: GeForce® GTX 1070
 * RAM: 32GB
 * OS : Ubuntu 16.04 
+
+Result
+---
+pass
+
