@@ -34,7 +34,7 @@ Result
 ---
 ![](https://github.com/SunnerLi/GAS/blob/master/output/generator_loss.png)    
 
-First, we make a simple conclusion for GAS idea: **you shouldn't shrink the size of discriminator by yourself!** The above image shows the loss curve of generator. As you can see, if the depth-wise separable convolution idea is adopted, the performance of whole LSGAN will crash! Not only the correct images cannot be rendered, but also the generator loss cannot converge. The inception only structure can get great performance, but the size of discriminator didn't reduce very much.    
+In our experiments, we train the models for 2000 iterations, and capture the information in each 200 iterations. First, we make a simple conclusion for GAS idea: **you shouldn't shrink the size of discriminator by yourself!** The above image shows the loss curve of generator. As you can see, if the depth-wise separable convolution idea is adopted, the performance of whole LSGAN will crash! Not only the correct images cannot be rendered, but also the generator loss cannot converge. The inception only structure can get great performance, but the size of discriminator didn't reduce very much.    
 
 ![](https://github.com/SunnerLi/GAS/blob/master/output/discriminator_loss.png)    
 
