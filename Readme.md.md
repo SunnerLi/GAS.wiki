@@ -1,4 +1,4 @@
-# GAS - Generative Auxiliary Strategy to Accelerate Unconditional GAN training
+# GAS - Generative Auxiliary Strategy to Accelerate Unconditional GAN Training
 
 [![Packagist](https://img.shields.io/badge/Tensorflow-1.3.0-yellow.svg)]()
 [![Packagist](https://img.shields.io/badge/Tensorlayer-1.7.3-yellow.svg)]()
