@@ -16,7 +16,7 @@ Abstraction
 ---
 This work discusses the strategy to reduce the utilization of discriminator, but remain the performance of unconditional training. We discuss for 6 cases and show the result at below. The problem we do the experiment is MNIST LSGAN[1] training. In this work, we consider depthwise separable convolutions[2], inception[3] and dense block[4] idea to revise the discriminator.      
 
-Case explain
+Case Explain
 ---
 index | model description | size (MB)
 ----- | ----------------- | ---------
