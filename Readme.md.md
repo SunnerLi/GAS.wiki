@@ -40,11 +40,11 @@ Result
 ---
 ![](https://github.com/SunnerLi/GAS/blob/master/img/generator_loss.png)    
 
-In our experiments, we train the models for 2000 iterations, and capture the information in each 200 iterations. First, we make a simple conclusion for GAS idea: **you shouldn't shrink the size of discriminator by yourself!** The above image shows the loss curve of generator. As you can see, if the depth-wise separable convolution idea is adopted, the performance of whole LSGAN will crash! Not only the correct images cannot be rendered, but also the generator loss cannot converge. The inception only structure can get great performance, but the size of discriminator didn't reduce very much.    
+In our experiments, we train the models for 2000 iterations, and capture the information in each 200 iterations. First, we make a simple conclusion for GAS idea: **you shouldn't shrink the size of discriminator by yourself!** The above image shows the loss curve of generator. As you can see, if the depth-wise separable convolution idea is adopted, the performance of whole LSGAN will crash! Not only the correct images cannot be rendered, but also the generator can cheat the discriminator easily. The inception-only structure can get great performance, but the size of discriminator didn't reduce very much than the smallest one.    
 
 ![](https://github.com/SunnerLi/GAS/blob/master/img/discriminator_loss.png)    
 
-Next, we shows the loss curve of discriminator. Unlike my inference, the loss of discriminator approximate to zero! It means the discriminator can judge if the image is fake or not, but generator cannot learn anything. I might not give any explanation about this result but using original discriminator might be the best idea.    
+Next, we shows the loss curve of discriminator. Unlike my inference, the loss of discriminator approximate to highest! It means the discriminator cannot judge if the image is fake or not, and the generator cannot learn anything. I might not give any explanation about this result but using original discriminator might be the best idea.    
 
 ![](https://github.com/SunnerLi/GAS/blob/master/img/result.gif)    
 
