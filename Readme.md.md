@@ -23,6 +23,13 @@ Case explain
 5. Only adopt inception idea with the number of base filter is 16
 6. Only adopt inception idea with the number of base filter is 8
 
+Model size
+---
+index | model description | size (MB)
+---- | --- | --- | ---
+LearnShare | 12
+Mike |  32
+
 Environment
 ---
 * CPU: Intel(R) Core(TM) i7-4790
