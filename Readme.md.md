@@ -1,4 +1,4 @@
-# GAS - Generative Auxiliary Strategy to Accelerate GAN training
+# GAS - Generative Auxiliary Strategy to Accelerate Unconditional GAN training
 
 Motivation
 ---
@@ -8,8 +8,13 @@ However, in order to enlarge the capacity of the discriminator, the size of disc
 
 Abstraction
 ---
-This work discusses the strategy to reduce the utilization of discriminator, but remain the performance of unconditional training. We discuss for 6 cases and show the result at below. The problem we do the experiment is MNIST LSGAN training.     
+This work discusses the strategy to reduce the utilization of discriminator, but remain the performance of unconditional training. We discuss for 6 cases and show the result at below. The problem we do the experiment is MNIST LSGAN[1] training. In this work, we consider depthwise separable convolutions[2], inception[3] and dense block[4] idea to revise the discriminator.      
 
 Case explain
 ---
-1. Original 
+1. Original LSGAN discriminator
+2. fuse the idea of depthwise separable convolutions and inception
+3. Only adopt inception idea with the number of base filter is 32
+4. fuse the idea of depthwise separable convolutions, inception and 4 dense block
+5. Only adopt inception idea with the number of base filter is 16
+6. Only adopt inception idea with the number of base filter is 8
