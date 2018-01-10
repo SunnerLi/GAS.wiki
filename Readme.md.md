@@ -54,7 +54,9 @@ At last, we shows the render performance of these six images. As you can see, th
 
 Conclusion
 ---
-1. By adopting inception idea with 32 base filter, the whole LSGAN performance is approximate the same as original discriminator, but we reduce about 
+1. By adopting inception idea with 32 base filter, the whole LSGAN performance is approximate the same as original discriminator, but we reduce about **1.59** time as the origin    
+2. The render performance will crash if you adopt depth-wise convolution idea into your discriminator   
+3. **It's not recommend to use leaky ReLU in your model, some reason will lead it crash still     
     
 
 Reference
