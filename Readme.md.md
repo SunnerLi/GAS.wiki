@@ -26,9 +26,13 @@ Case explain
 Model size
 ---
 index | model description | size (MB)
----- | --- | --- | ---
-LearnShare | 12
-Mike |  32
+----- | ----------------- | ---------
+ 1 | Original | 777 
+ 2 | depthwise conv + inception | 199 
+ 3 | inception (k=32) | 489 
+ 4 | Original | 777 
+ 5 | Original | 777 
+ 6 | Original | 777 
 
 Environment
 ---
