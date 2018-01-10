@@ -30,9 +30,9 @@ index | model description | size (MB)
  1 | Original | 777 
  2 | depthwise conv + inception | 199 
  3 | inception (k=32) | 489 
- 4 | Original | 777 
- 5 | Original | 777 
- 6 | Original | 777 
+ 4 | depthwise conv + inception + dense | 393 
+ 5 | inception (k=16) | 361 
+ 6 | inception (k=8) | 297 
 
 Environment
 ---
