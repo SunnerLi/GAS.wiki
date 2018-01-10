@@ -4,6 +4,8 @@
 [![Packagist](https://img.shields.io/badge/Tensorlayer-1.7.3-yellow.svg)]()
 [![Packagist](https://img.shields.io/badge/Python-2.7+-blue.svg)]()
 
+![](https://github.com/SunnerLi/GAS/blob/master/img/structure.jpg)
+
 Motivation
 ---
 How to train generative adversarial network is a very popular issue in recent year. However, you should create the two network to train GAN. The major part of the GAN is generator network that it will learn the join probability of the prior distribution and the observation. On the contrary, the goal of discriminator is just need to give the right guide of JS divergence and lead the generator to revise the parameter toward the right orientation.     
@@ -36,15 +38,15 @@ Environment
 
 Result
 ---
-![](https://github.com/SunnerLi/GAS/blob/master/output/generator_loss.png)    
+![](https://github.com/SunnerLi/GAS/blob/master/img/generator_loss.png)    
 
 In our experiments, we train the models for 2000 iterations, and capture the information in each 200 iterations. First, we make a simple conclusion for GAS idea: **you shouldn't shrink the size of discriminator by yourself!** The above image shows the loss curve of generator. As you can see, if the depth-wise separable convolution idea is adopted, the performance of whole LSGAN will crash! Not only the correct images cannot be rendered, but also the generator loss cannot converge. The inception only structure can get great performance, but the size of discriminator didn't reduce very much.    
 
-![](https://github.com/SunnerLi/GAS/blob/master/output/discriminator_loss.png)    
+![](https://github.com/SunnerLi/GAS/blob/master/img/discriminator_loss.png)    
 
 Next, we shows the loss curve of discriminator. Unlike my inference, the loss of discriminator approximate to zero! It means the discriminator can judge if the image is fake or not, but generator cannot learn anything. I might not give any explanation about this result but using original discriminator might be the best idea.    
 
-![](https://github.com/SunnerLi/GAS/blob/master/output/result.gif)    
+![](https://github.com/SunnerLi/GAS/blob/master/img/result.gif)    
 
 original | depthwise conv + inception | inception(k=32)
 -------- | ---------------------------| -----------------
