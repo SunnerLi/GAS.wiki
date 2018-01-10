@@ -51,6 +51,10 @@ original | depthwise conv + inception | inception(k=32)
 depthwise conv + inception + dense | inception(k=16) | inception(k=8)
     
 At last, we shows the render performance of these six images. As you can see, the performance which model adopt depth-wise separable convolution is very poor! To reduce the size of model, we try to reduce the number of base filter in inception idea. Fortunately, the mode collapse problem occurs. 
+
+Conclusion
+---
+1. By adopting inception idea with 32 base filter, the whole LSGAN performance is approximate the same as original discriminator, but we reduce about 
     
 
 Reference
