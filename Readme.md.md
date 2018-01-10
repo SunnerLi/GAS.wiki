@@ -32,14 +32,16 @@ Environment
 
 Result
 ---
-![](https://github.com/SunnerLi/GAS/blob/master/output/generator_loss.png)
-First, we make a simple conclusion for GAS idea: you shouldn't shrink the size of discriminator by yourself! The above image shows the loss curve of generator. As you can see, if the depthwise separable convolution idea is adopted, the performance of whole LSGAN will crash! Not only the correct images cannot be rendered, but also the generator loss cannot converge. The inception only structure can get great performance, but the size of discriminator didn't reduce very much.    
+![](https://github.com/SunnerLi/GAS/blob/master/output/generator_loss.png)    
 
-![](https://github.com/SunnerLi/GAS/blob/master/output/discriminator_loss.png)
+First, we make a simple conclusion for GAS idea: **you shouldn't shrink the size of discriminator by yourself!** The above image shows the loss curve of generator. As you can see, if the depth-wise separable convolution idea is adopted, the performance of whole LSGAN will crash! Not only the correct images cannot be rendered, but also the generator loss cannot converge. The inception only structure can get great performance, but the size of discriminator didn't reduce very much.    
+
+![](https://github.com/SunnerLi/GAS/blob/master/output/discriminator_loss.png)    
+
 Next, we shows the loss curve of discriminator. Unlike my inference, the loss of discriminator approximate to zero! It means the discriminator can judge if the image is fake or not, but generator cannot learn anything. I might not give any explanation about this result but using original discriminator might be the best idea.    
 
-![](https://github.com/SunnerLi/GAS/blob/master/output/result.gif)
-dd
+![](https://github.com/SunnerLi/GAS/blob/master/output/result.gif)    
+At last, we shows the render performance of these six images. As you can see, the performance which model adopt depth-wise separable convolution is very poor! To reduce the size of model, we try to reduce the number of base filter in inception idea. Fortunately, the mode collapse problem occurs. 
     
 
 Reference
