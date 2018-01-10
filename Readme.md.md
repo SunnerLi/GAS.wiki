@@ -27,13 +27,13 @@ Model size
 ---
 index | model description | size (MB)
 ----- | ----------------- | ---------
- 1 | Original | 777 
- 2 | depthwise conv + inception | 199 
- 3 | inception (k=32) | 489 
+ 1 | Original LSGAN discriminator | 777 
+ 2 | fuse the idea of depthwise separable convolutions and inception | 199 
+ 3 | Only adopt inception idea with the number of base filter is 32 | 489 
  4 | fuse the idea of depthwise separable convolutions, inception and 4 dense block | 393 
  4 | depthwise conv + inception + dense | 393 
- 5 | inception (k=16) | 361 
- 6 | inception (k=8) | 297 
+ 5 | Only adopt inception idea with the number of base filter is 16 | 361 
+ 6 | Only adopt inception idea with the number of base filter is 8 | 297 
 
 Environment
 ---
