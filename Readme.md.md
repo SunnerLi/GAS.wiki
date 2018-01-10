@@ -16,24 +16,16 @@ This work discusses the strategy to reduce the utilization of discriminator, but
 
 Case explain
 ---
-1. Original LSGAN discriminator
-2. fuse the idea of depthwise separable convolutions and inception
-3. Only adopt inception idea with the number of base filter is 32
-4. fuse the idea of depthwise separable convolutions, inception and 4 dense block
-5. Only adopt inception idea with the number of base filter is 16
-6. Only adopt inception idea with the number of base filter is 8
-
-Model size
----
 index | model description | size (MB)
 ----- | ----------------- | ---------
  1 | Original LSGAN discriminator | 777 
  2 | fuse the idea of depthwise separable convolutions and inception | 199 
- 3 | Only adopt inception idea with the number of base filter is 32 | 489 
+ 3 | Only adopt inception idea with the number of base filter is 32 | **489 **
  4 | fuse the idea of depthwise separable convolutions, inception and 4 dense block | 393 
  4 | depthwise conv + inception + dense | 393 
  5 | Only adopt inception idea with the number of base filter is 16 | 361 
  6 | Only adopt inception idea with the number of base filter is 8 | 297 
+
 
 Environment
 ---
