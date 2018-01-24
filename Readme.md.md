@@ -4,6 +4,8 @@
 [![Packagist](https://img.shields.io/badge/Tensorlayer-1.7.3-yellow.svg)]()
 [![Packagist](https://img.shields.io/badge/Python-2.7+-blue.svg)]()
 
+#### You should read the acknowledgement before you finish reading readme
+
 ![](https://github.com/SunnerLi/GAS/blob/master/img/structure.jpg)
 
 Motivation
