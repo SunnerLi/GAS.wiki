@@ -56,9 +56,12 @@ At last, we shows the render performance of these six images. As you can see, th
 
 Conclusion
 ---
-1. By adopting inception idea with 32 base filter, the whole LSGAN performance is approximate the same as original discriminator, but we reduce about **1.59** time as the origin    
-2. The render performance will crash if you adopt depth-wise convolution idea into your discriminator   
-3. **It's not recommend to use leaky ReLU in your model, some reason will lead it crash still**     
+1. The render performance will crash if you adopt depth-wise convolution idea into your discriminator   
+2. **It's not recommend to use leaky ReLU in your model, some reason will lead it crash still**     
+
+Acknowledgement
+---
+For the previous version of conclusion, the 1.59 times of reduction is achieve. However, after I use pytorch to reproduce the models, the size difference between two model is very little. Since the tensorflow will occupy the GPU rigidly while pytorch will ask for appropriate size. By the pytorch re-implementation, it's reasonable that the size of two models are similar. As the result, it's not efficient to use the GAS version to reduce the memory usage.    
     
 
 Reference
